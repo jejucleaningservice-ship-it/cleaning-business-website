@@ -71,9 +71,20 @@ section { padding: 75px 8%; }
     gap: 25px;
 }
 .service {
-    padding: 30px;
     background: #f2f6fa;
     border-radius: 8px;
+    overflow: hidden;
+}
+
+.service img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.service-content {
+    padding: 25px;
 }
 .service h3 { color: #174d72; }
 .about { background: #f2f6fa; }
@@ -131,8 +142,34 @@ footer {
         <p>Professional cleaning solutions for your workplace.</p>
     </div>
 
-    <div class="services">
-        <div class="service">
+<div class="services">
+
+    <div class="service">
+        <img src="childcare.jpg" alt="Childcare cleaning">
+        <div class="service-content">
+            <h3>Childcare Cleaning</h3>
+            <p>Professional cleaning for childcare centres, including detailed cleaning of surfaces, windows and common areas.</p>
+        </div>
+    </div>
+
+    <div class="service">
+        <img src="office.jpg" alt="Office cleaning">
+        <div class="service-content">
+            <h3>Office Cleaning</h3>
+            <p>Clean and professional workspaces for offices and commercial properties.</p>
+        </div>
+    </div>
+
+    <div class="service">
+        <img src="medical.jpg" alt="Medical cleaning">
+        <div class="service-content">
+            <h3>Medical & Dental Cleaning</h3>
+            <p>Professional cleaning services for medical and dental workplaces.</p>
+        </div>
+    </div>
+
+</div>
+    <div class="service">
             <h3>Childcare Cleaning</h3>
             <p>Cleaning solutions for childcare centres, including
             detailed cleaning of surfaces, windows and common areas.</p>
