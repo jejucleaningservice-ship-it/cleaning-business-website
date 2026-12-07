@@ -215,7 +215,63 @@ footer {
 </section>
 
 
+
 <section id="contact">
+    <div class="section-title">
+        <h2>Request a Free Quote</h2>
+        <p>Tell us about your cleaning requirements.</p>
+        <p>We'll get back to you as soon as possible.</p>
+
+        <form action="https://formsubmit.co/jejucleaningservice@gmail.com"
+              method="POST"
+              style="max-width:600px; margin:30px auto; text-align:left;">
+
+            <input type="hidden" name="_subject"
+                   value="New Cleaning Quote Request">
+
+            <label>Your Name</label>
+            <input type="text" name="name" required
+                   placeholder="Your full name"
+                   style="width:100%; padding:14px; margin:8px 0 18px;">
+
+            <label>Business Name</label>
+            <input type="text" name="business"
+                   placeholder="Your business name"
+                   style="width:100%; padding:14px; margin:8px 0 18px;">
+
+            <label>Email Address</label>
+            <input type="email" name="email" required
+                   placeholder="Your email"
+                   style="width:100%; padding:14px; margin:8px 0 18px;">
+
+            <label>Phone Number</label>
+            <input type="tel" name="phone" required
+                   placeholder="Your phone number"
+                   style="width:100%; padding:14px; margin:8px 0 18px;">
+
+            <label>Cleaning Service</label>
+            <select name="service" required
+                    style="width:100%; padding:14px; margin:8px 0 18px;">
+                <option value="">Select a service</option>
+                <option>Childcare Cleaning</option>
+                <option>Office Cleaning</option>
+                <option>Medical & Dental Cleaning</option>
+                <option>Residential Cleaning</option>
+                <option>Other</option>
+            </select>
+
+            <label>Tell us about your requirements</label>
+            <textarea name="message" required
+                      placeholder="Property size, location, cleaning frequency..."
+                      rows="5"
+                      style="width:100%; padding:14px; margin:8px 0 18px;"></textarea>
+
+            <button type="submit" class="btn">
+                SUBMIT QUOTE REQUEST
+            </button>
+        </form>
+    </div>
+</section>
     <div class="section-title">
         <h2>Request a Free Quote</h2>
         <p>Looking for a reliable cleaning partner in Sydney?</p>
